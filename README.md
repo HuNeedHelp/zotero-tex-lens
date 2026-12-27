@@ -19,6 +19,20 @@
 
 建议优先使用反斜杠形式。为减少金额误判，单美元符号包围的纯数字、紧挨外侧数字或内侧带首尾空格的内容会跳过。金额和公式混排时可以用行内代码保留特定文字。
 
+## 通过 Zotero 插件市场试装
+
+如果你已经安装了 Zotero Add-ons，想在市场里查看和安装此版本，可以临时切换到本项目的单插件目录。此目录独立于市场默认列表。可在[收录申请](https://github.com/syt2/zotero-addons-scraper/pull/395)中查看默认列表的处理进度。
+
+1. 记下市场底部当前选中的源，选择「自定义」。
+2. 在「自定义源」中粘贴下面的地址，按回车并刷新。
+3. 双击 TeX Lens，点击「安装」。完成后切回原来的源，即可继续浏览其他插件。
+
+```text
+https://raw.githubusercontent.com/HuNeedHelp/zotero-tex-lens/main/catalog.json
+```
+
+若访问超时，可使用[备用目录](https://cdn.jsdelivr.net/gh/HuNeedHelp/zotero-tex-lens@main/catalog.json)的链接，或直接下载 XPI。
+
 ## 适用范围
 
 - 适配 Zotero 10.0.11 至 10.0.x 后续版本，已在 Windows 版 10.0.11 实测。插件使用编辑器内部接口，其他版本需要另行验证。
