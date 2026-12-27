@@ -1,0 +1,16 @@
+{
+  "manifest_version": 2,
+  "name": "TeX Lens · 笔记公式预览",
+  "version": "1.0.0",
+  "description": "Automatically preview LaTeX in Zotero notes. Click a formula to edit its source. 离线原位预览笔记中的 LaTeX 公式。",
+  "author": "HuNeedHelp",
+  "homepage_url": "https://github.com/HuNeedHelp/zotero-tex-lens",
+  "applications": {
+    "zotero": {
+      "id": "tex-lens@huneedhelp.github.io",
+      "strict_min_version": "10.0.11",
+      "strict_max_version": "10.0.*",
+      "update_url": "https://github.com/HuNeedHelp/zotero-tex-lens/releases/latest/download/updates.json"
+    }
+  }
+}
